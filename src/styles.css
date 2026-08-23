@@ -59,10 +59,26 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-navy: var(--navy);
+  --color-navy-mid: var(--navy-mid);
+  --color-navy-light: var(--navy-light);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-pale: var(--gold-pale);
+  --color-offwhite: var(--offwhite);
 }
+
 
 :root {
   --radius: 0.625rem;
+  --navy: oklch(0.21 0.05 260);
+  --navy-mid: oklch(0.28 0.06 260);
+  --navy-light: oklch(0.38 0.09 262);
+  --gold: oklch(0.75 0.11 88);
+  --gold-light: oklch(0.85 0.09 90);
+  --gold-pale: oklch(0.94 0.05 92);
+  --offwhite: oklch(0.975 0.008 90);
+
   --background: oklch(1 0 0);
   --foreground: oklch(0.129 0.042 264.695);
   --card: oklch(1 0 0);
