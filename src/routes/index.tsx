@@ -36,7 +36,6 @@ export const Route = createFileRoute("/")({
             "Finance and IT support for UK small businesses, run by a husband-and-wife team.",
           areaServed: "United Kingdom",
           email: "hello@fitbss.com",
-          telephone: "+44 (0) 000 000 0000",
           founder: [
             { "@type": "Person", name: "Veronica Vladiuc", jobTitle: "Management Accountant" },
             { "@type": "Person", name: "Denis Vladiuc", jobTitle: "IT Specialist" },
@@ -524,7 +523,7 @@ function Index() {
             </div>
             <ol className="mt-12 grid gap-6 md:grid-cols-4">
               {[
-                ["1", "First conversation", "A free, open call to understand your business — no agenda, no obligation."],
+                ["1", "First conversation", "A free, open conversation to understand your business — no agenda, no obligation."],
                 ["2", "Deep dive", "We map finance and IT in detail with your team, identifying gaps and opportunities."],
                 ["3", "Joint plan", "We co-create a prioritised roadmap — transparent, practical, owned by both sides."],
                 ["4", "Deliver & coach", "We implement alongside your team and support you for as long as it takes."],
@@ -557,7 +556,7 @@ function Index() {
                   t: "First conversation",
                   price: "Free",
                   note: "Free advice · Free quote",
-                  d: "An open call to understand your business and see whether we're a fit.",
+                  d: "An open conversation to understand your business and see whether we're a fit.",
                 },
                 {
                   t: "Discovery & plan",
@@ -607,13 +606,12 @@ function Index() {
             <h2 className="text-3xl font-bold text-navy">Get in touch</h2>
             <GoldRule center />
             <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-              Ready to find out what&apos;s really holding your business back? Email or
-              call us and we&apos;ll arrange a first conversation — free advice, free quotes, no obligation.
+              Ready to find out what&apos;s really holding your business back? Email us and
+              we&apos;ll arrange a first conversation — free advice, free quotes, no obligation.
             </p>
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {[
                 ["📧", "Email", "hello@fitbss.com", "mailto:hello@fitbss.com"],
-                ["📞", "Phone", "+44 (0) 000 000 0000", "tel:+440000000000"],
                 ["📍", "Location", "United Kingdom — remote & on-site", null],
                 ["🕐", "Hours", "Monday – Friday, 9:00am – 5:30pm", null],
               ].map(([icon, label, value, href]) => (

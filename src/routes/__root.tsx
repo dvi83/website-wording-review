@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -77,14 +78,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "FIT Business Support — Finance and IT for UK small businesses" },
+      {
+        name: "description",
+        content:
+          "Finance and IT support for UK small businesses, run by Veronica and Denis Vladiuc — a husband-and-wife team. Free first conversation, free advice, free quotes.",
+      },
+      { name: "author", content: "FIT Business Support LLP" },
+      {
+        property: "og:title",
+        content: "FIT Business Support — Finance and IT for UK small businesses",
+      },
+      {
+        property: "og:description",
+        content:
+          "One team for both your finances and your systems. Free first conversation, free advice, free quotes — no packages.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
