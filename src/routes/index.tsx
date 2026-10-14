@@ -31,13 +31,14 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
           name: "FIT Business Support",
+          legalName: "FIT Business Support LLP",
           description:
             "Finance and IT support for UK small businesses, run by a husband-and-wife team.",
           areaServed: "United Kingdom",
-          email: "hello@fitbss.co.uk",
+          email: "hello@fitbss.com",
           telephone: "+44 (0) 000 000 0000",
           founder: [
-            { "@type": "Person", name: "Veronica Vladiuc", jobTitle: "Financial Advisor" },
+            { "@type": "Person", name: "Veronica Vladiuc", jobTitle: "Management Accountant" },
             { "@type": "Person", name: "Denis Vladiuc", jobTitle: "IT Specialist" },
           ],
         }),
@@ -227,7 +228,7 @@ function Index() {
                   <div>
                     <h4 className="font-semibold">Veronica Vladiuc</h4>
                     <p className="text-xs uppercase tracking-wider text-gold">
-                      Financial Advisor
+                      Management Accountant
                     </p>
                     <p className="mt-1 text-sm text-white/65">
                       Financial health checks · Cashflow · Budgeting · VAT · Management
@@ -547,13 +548,15 @@ function Index() {
               <h2 className="text-3xl font-bold text-navy">Fees</h2>
               <GoldRule center />
               <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-                Clear pricing, agreed before any work starts. No surprise invoices.
+                Clear pricing, agreed before any work starts. The first conversation is free — free advice and free quotes. No surprise invoices.
               </p>
             </div>
             <div className="mt-12 grid gap-6 md:grid-cols-3">
               {[
                 {
                   t: "First conversation",
+                  price: "Free",
+                  note: "Free advice · Free quote",
                   d: "An open call to understand your business and see whether we're a fit.",
                 },
                 {
@@ -570,20 +573,30 @@ function Index() {
                   className="rounded-2xl border-2 border-dashed border-gold/50 bg-card p-7 text-center"
                 >
                   <h3 className="font-bold text-navy">{f.t}</h3>
-                  <p className="mt-4 text-3xl font-extrabold text-muted-foreground/40">
-                    —
-                  </p>
-                  <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">
-                    Price to be confirmed
-                  </p>
+                  {f.price ? (
+                    <>
+                      <p className="mt-4 text-3xl font-extrabold text-navy">{f.price}</p>
+                      <p className="mt-1 text-xs uppercase tracking-wider text-gold">
+                        {f.note}
+                      </p>
+                    </>
+                  ) : (
+                    <>
+                      <p className="mt-4 text-3xl font-extrabold text-muted-foreground/40">
+                        —
+                      </p>
+                      <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">
+                        Price to be confirmed
+                      </p>
+                    </>
+                  )}
                   <p className="mt-4 text-sm text-muted-foreground">{f.d}</p>
                 </article>
               ))}
             </div>
             <p className="mx-auto mt-8 max-w-2xl rounded-xl border border-dashed border-gold/60 bg-gold-pale/40 p-4 text-center text-sm font-medium text-navy">
-              ⚠️ Internal reminder: fees are not set yet. Agree and fill in these three
-              numbers (and whether the first conversation stays free) before the site
-              goes live.
+              ⚠️ Internal reminder: fees are not set yet. Agree and fill in these two
+              numbers before the site goes live.
             </p>
           </div>
         </section>
@@ -595,11 +608,11 @@ function Index() {
             <GoldRule center />
             <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
               Ready to find out what&apos;s really holding your business back? Email or
-              call us and we&apos;ll arrange a first conversation — no obligation.
+              call us and we&apos;ll arrange a first conversation — free advice, free quotes, no obligation.
             </p>
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                ["📧", "Email", "hello@fitbss.co.uk", "mailto:hello@fitbss.co.uk"],
+                ["📧", "Email", "hello@fitbss.com", "mailto:hello@fitbss.com"],
                 ["📞", "Phone", "+44 (0) 000 000 0000", "tel:+440000000000"],
                 ["📍", "Location", "United Kingdom — remote & on-site", null],
                 ["🕐", "Hours", "Monday – Friday, 9:00am – 5:30pm", null],
@@ -628,7 +641,7 @@ function Index() {
               ))}
             </div>
             <a
-              href="mailto:hello@fitbss.co.uk"
+              href="mailto:hello@fitbss.com"
               className="mt-10 inline-block rounded-md bg-navy px-7 py-3 text-sm font-bold text-white transition-colors hover:bg-navy-mid"
             >
               Email us
@@ -687,7 +700,7 @@ function Index() {
           </div>
         </div>
         <div className="mx-auto mt-8 max-w-[1140px] border-t border-white/10 pt-6 text-xs">
-          © {new Date().getFullYear()} FIT Business Support Ltd. All rights reserved.
+          © {new Date().getFullYear()} FIT Business Support LLP · Registered in England & Wales, company no. OC461767. All rights reserved.
         </div>
       </footer>
     </div>
