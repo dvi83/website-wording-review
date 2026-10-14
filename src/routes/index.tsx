@@ -555,6 +555,8 @@ function Index() {
               {[
                 {
                   t: "First conversation",
+                  price: "Free",
+                  note: "Free advice · Free quote",
                   d: "An open call to understand your business and see whether we're a fit.",
                 },
                 {
@@ -571,20 +573,30 @@ function Index() {
                   className="rounded-2xl border-2 border-dashed border-gold/50 bg-card p-7 text-center"
                 >
                   <h3 className="font-bold text-navy">{f.t}</h3>
-                  <p className="mt-4 text-3xl font-extrabold text-muted-foreground/40">
-                    —
-                  </p>
-                  <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">
-                    Price to be confirmed
-                  </p>
+                  {f.price ? (
+                    <>
+                      <p className="mt-4 text-3xl font-extrabold text-navy">{f.price}</p>
+                      <p className="mt-1 text-xs uppercase tracking-wider text-gold">
+                        {f.note}
+                      </p>
+                    </>
+                  ) : (
+                    <>
+                      <p className="mt-4 text-3xl font-extrabold text-muted-foreground/40">
+                        —
+                      </p>
+                      <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">
+                        Price to be confirmed
+                      </p>
+                    </>
+                  )}
                   <p className="mt-4 text-sm text-muted-foreground">{f.d}</p>
                 </article>
               ))}
             </div>
             <p className="mx-auto mt-8 max-w-2xl rounded-xl border border-dashed border-gold/60 bg-gold-pale/40 p-4 text-center text-sm font-medium text-navy">
-              ⚠️ Internal reminder: fees are not set yet. Agree and fill in these three
-              numbers (and whether the first conversation stays free) before the site
-              goes live.
+              ⚠️ Internal reminder: fees are not set yet. Agree and fill in these two
+              numbers before the site goes live.
             </p>
           </div>
         </section>
