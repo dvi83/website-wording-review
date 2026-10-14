@@ -608,7 +608,7 @@ function Index() {
             <GoldRule center />
             <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
               Ready to find out what&apos;s really holding your business back? Email or
-              call us and we&apos;ll arrange a first conversation — no obligation.
+              call us and we&apos;ll arrange a first conversation — free advice, free quotes, no obligation.
             </p>
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {[
