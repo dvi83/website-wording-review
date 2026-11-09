@@ -52,7 +52,7 @@ const NAV = [
   { href: "#approach", label: "Approach" },
   { href: "#outcomes", label: "Outcomes" },
   { href: "#why-us", label: "Why Us" },
-  { href: "#fees", label: "Fees" },
+  { href: "#costs", label: "Costs" },
 ];
 
 function GoldRule({ center = false }: { center?: boolean }) {
@@ -540,62 +540,50 @@ function Index() {
           </div>
         </section>
 
-        {/* FEES */}
-        <section id="fees" className="px-6 py-20">
+        {/* WHAT IT COSTS */}
+        <section id="costs" className="px-6 py-20">
           <div className="mx-auto max-w-[1140px]">
             <div className="text-center">
-              <h2 className="text-3xl font-bold text-navy">Fees</h2>
+              <h2 className="text-3xl font-bold text-navy">What it costs</h2>
               <GoldRule center />
               <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-                Clear pricing, agreed before any work starts. The first conversation is free — free advice and free quotes. No surprise invoices.
+                We don&apos;t publish a price list, because no two businesses need the
+                same thing. What we charge is worked out from what we find.
               </p>
             </div>
             <div className="mt-12 grid gap-6 md:grid-cols-3">
               {[
                 {
-                  t: "First conversation",
-                  price: "Free",
-                  note: "Free advice · Free quote",
-                  d: "An open conversation to understand your business and see whether we're a fit.",
+                  k: "No obligation",
+                  t: "The first conversation is free",
+                  d: "Free advice and a free quote. Nothing to sign, nothing to commit to — just an honest look at where your business stands.",
                 },
                 {
-                  t: "Discovery & plan",
-                  d: "A finance and IT review of your business, ending in a prioritised written plan.",
+                  k: "No guesswork",
+                  t: "Priced from what we find",
+                  d: "Across the initial and follow-up calls we learn the size of the job: the systems involved, the state of the books, and how much you want us to handle.",
                 },
                 {
-                  t: "Ongoing support",
-                  d: "Delivery, coaching and monthly support, scoped around what you actually need.",
+                  k: "No surprises",
+                  t: "Agreed before work starts",
+                  d: "You get a written plan with the cost agreed up front. No packages, no hourly surprises, no invoice you didn't expect.",
                 },
-              ].map((f) => (
+              ].map((c) => (
                 <article
-                  key={f.t}
-                  className="rounded-2xl border-2 border-dashed border-gold/50 bg-card p-7 text-center"
+                  key={c.t}
+                  className="rounded-2xl border border-border bg-card p-7 text-center shadow-sm"
                 >
-                  <h3 className="font-bold text-navy">{f.t}</h3>
-                  {f.price ? (
-                    <>
-                      <p className="mt-4 text-3xl font-extrabold text-navy">{f.price}</p>
-                      <p className="mt-1 text-xs uppercase tracking-wider text-gold">
-                        {f.note}
-                      </p>
-                    </>
-                  ) : (
-                    <>
-                      <p className="mt-4 text-3xl font-extrabold text-muted-foreground/40">
-                        —
-                      </p>
-                      <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">
-                        Price to be confirmed
-                      </p>
-                    </>
-                  )}
-                  <p className="mt-4 text-sm text-muted-foreground">{f.d}</p>
+                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-gold">
+                    {c.k}
+                  </p>
+                  <h3 className="mt-3 font-bold text-navy">{c.t}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{c.d}</p>
                 </article>
               ))}
             </div>
-            <p className="mx-auto mt-8 max-w-2xl rounded-xl border border-dashed border-gold/60 bg-gold-pale/40 p-4 text-center text-sm font-medium text-navy">
-              ⚠️ Internal reminder: fees are not set yet. Agree and fill in these two
-              numbers before the site goes live.
+            <p className="mx-auto mt-8 max-w-2xl rounded-xl border border-gold/40 bg-gold-pale/40 p-4 text-center text-sm font-medium text-navy">
+              Fees are calculated from the discoveries made during the initial and
+              follow-up calls — so the quote reflects your business, not a package.
             </p>
           </div>
         </section>
