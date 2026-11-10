@@ -606,23 +606,23 @@ function Index() {
             </p>
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {[
-                [Mail, "Email", "hello@fitbss.com", "mailto:hello@fitbss.com"],
-                [MapPin, "Location", "United Kingdom — remote & on-site", null],
-                [Clock, "Hours", "Monday – Friday, 9:00am – 5:30pm", null],
-              ].map(([Icon, label, value, href]) => (
+                { Icon: Mail, label: "Email", value: "hello@fitbss.com", href: "mailto:hello@fitbss.com" },
+                { Icon: MapPin, label: "Location", value: "United Kingdom — remote & on-site", href: null },
+                { Icon: Clock, label: "Hours", value: "Monday – Friday, 9:00am – 5:30pm", href: null },
+              ].map(({ Icon, label, value, href }) => (
                 <div
-                  key={label as string}
+                  key={label}
                   className="rounded-2xl border border-border bg-card p-6"
                 >
                   <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-lg bg-gold-pale text-xl">
-                    {(() => { const I = Icon as typeof Mail; return <I className="h-5 w-5 text-navy" aria-hidden />; })()}
+                    <Icon className="h-5 w-5 text-navy" aria-hidden />
                   </div>
                   <h3 className="mt-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                     {label}
                   </h3>
                   {href ? (
                     <a
-                      href={href as string}
+                      href={href}
                       className="mt-1 block text-sm font-medium text-navy hover:text-gold"
                     >
                       {value}
