@@ -12,15 +12,12 @@ Last checked: 10 Nov 2026, 11:19 UTC. Live at https://fitbss.com (www redirects 
 
 ## Can be done here
 
-- [ ] **Privacy notice page.** None exists. Short page covering enquiries by email.
-- [ ] **Sitemap.xml** — currently 404, and no Google Search Console verification, so Google has no reason to index the site.
-- [ ] **Social-sharing image** — no og:image / twitter:image, so the link shows no picture when shared on WhatsApp, LinkedIn or Facebook.
-- [ ] **Canonical URL** — currently relative (`href="/"`); should be the absolute https://fitbss.com address.
-- [ ] **Swap the 15 emoji icons for proper icons** — they render differently on different machines.
-- [ ] **Favicon** — check whether it's still the default and replace with a FIT mark if so.
 - [ ] **Rename the Lovable address** — `trustworth-copy-studio.lovable.app` is still a public URL; could be `fitbss`.
 
 ## Done
+
+- Privacy notice page, sitemap, sharing picture, absolute canonical, proper icons, FIT site icon (10 Nov).
+- [ ] Google Search Console: needs a Google account connected (blocked on you).
 
 - Navy/gold single-page site: hero, husband-and-wife story, outcomes, "What it costs", email-only contact.
 - No phone number, no `tel:` link, no "call us" wording anywhere.
