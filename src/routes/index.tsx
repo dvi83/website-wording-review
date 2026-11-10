@@ -1,5 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { Link } from "@tanstack/react-router";
+import {
+  BarChart3, Laptop, Search, ClipboardList, Handshake, Network, Zap, Ear, Heart,
+  Ruler, Rocket, MessageCircle, Mail, MapPin, Clock,
+} from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -20,10 +25,12 @@ export const Route = createFileRoute("/")({
           "Veronica and Denis Vladiuc help UK small businesses fix cashflow visibility, reporting, systems and security — practically, and in plain English.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://fitbss.com/" },
+      { property: "og:image", content: "https://fitbss.com/og-image.jpg" },
+      { name: "twitter:image", content: "https://fitbss.com/og-image.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://fitbss.com/" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -188,7 +195,7 @@ function Index() {
               <div className="mt-8 space-y-5">
                 <div className="flex gap-4">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-gold-pale text-xl">
-                    📊
+                    <BarChart3 className="h-5 w-5 text-navy" aria-hidden />
                   </div>
                   <div>
                     <h3 className="font-semibold text-navy">Finance — wherever you are</h3>
@@ -200,7 +207,7 @@ function Index() {
                 </div>
                 <div className="flex gap-4">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-gold-pale text-xl">
-                    💻
+                    <Laptop className="h-5 w-5 text-navy" aria-hidden />
                   </div>
                   <div>
                     <h3 className="font-semibold text-navy">IT — built around your needs</h3>
@@ -273,7 +280,7 @@ function Index() {
               {[
                 {
                   n: "01",
-                  icon: "🔍",
+                  icon: Search,
                   title: "Discover",
                   label: "Understanding your business",
                   body: "We begin with an open conversation — no agenda, no pitch. We map your current situation across finance and IT and identify where the real opportunities are.",
@@ -281,7 +288,7 @@ function Index() {
                 },
                 {
                   n: "02",
-                  icon: "📋",
+                  icon: ClipboardList,
                   title: "Plan",
                   label: "Co-creating your solution",
                   body: "Together we turn what we've found into a clear, prioritised plan. No generic templates — a practical roadmap built around your goals and your capacity for change.",
@@ -289,7 +296,7 @@ function Index() {
                 },
                 {
                   n: "03",
-                  icon: "🤝",
+                  icon: Handshake,
                   title: "Implement & Support",
                   label: "Making it happen with your team",
                   body: "We work alongside your team to bring the plan to life, and stay available afterwards for coaching, monitoring or long-term support.",
@@ -301,7 +308,7 @@ function Index() {
                   className="rounded-2xl border border-border bg-card p-7 shadow-sm"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-2xl">{p.icon}</span>
+                    <p.icon className="h-7 w-7 text-gold" aria-hidden />
                     <span className="text-2xl font-extrabold text-gold/60">{p.n}</span>
                   </div>
                   <h3 className="mt-4 text-lg font-bold text-navy">{p.title}</h3>
@@ -426,19 +433,19 @@ function Index() {
             <div className="grid gap-4 sm:grid-cols-2">
               {[
                 {
-                  t: "🌐 Network infrastructure upgrade",
+                  i: Network, t: "Network infrastructure upgrade",
                   d: "Your team has scoped the work. We deliver the upgrade and hand it back — documented and running.",
                 },
                 {
-                  t: "📊 Finance process improvement",
+                  i: BarChart3, t: "Finance process improvement",
                   d: "You've identified gaps in reporting or controls. We embed alongside your finance team and work through them.",
                 },
                 {
-                  t: "🔍 Recurring audit concerns",
+                  i: Search, t: "Recurring audit concerns",
                   d: "If the same issues keep surfacing, we investigate the root causes and put the right processes in place.",
                 },
                 {
-                  t: "⚡ Automation & systems projects",
+                  i: Zap, t: "Automation & systems projects",
                   d: "Active Directory to Entra ID, file shares to SharePoint, scheduled reporting — delivered cleanly.",
                 },
               ].map((s) => (
@@ -446,7 +453,7 @@ function Index() {
                   key={s.t}
                   className="rounded-xl border border-white/10 bg-white/5 p-5"
                 >
-                  <h3 className="text-sm font-semibold text-gold">{s.t}</h3>
+                  <h3 className="flex items-center gap-2 text-sm font-semibold text-gold"><s.i className="h-4 w-4" aria-hidden />{s.t}</h3>
                   <p className="mt-2 text-sm text-white/70">{s.d}</p>
                 </div>
               ))}
@@ -468,32 +475,32 @@ function Index() {
             <div className="mt-12 grid gap-6 md:grid-cols-3">
               {[
                 {
-                  i: "👂",
+                  i: Ear,
                   t: "We listen first",
                   d: "Every engagement starts with understanding your business — not pitching our services.",
                 },
                 {
-                  i: "💍",
+                  i: Heart,
                   t: "One team, two specialisms",
                   d: "Finance and IT under one roof, run by two people who talk to each other every day.",
                 },
                 {
-                  i: "📐",
+                  i: Ruler,
                   t: "Shaped around you",
                   d: "We fit our expertise to your business, not your business to a package.",
                 },
                 {
-                  i: "🚀",
+                  i: Rocket,
                   t: "Built for the long term",
                   d: "We build solutions that last and stay involved for as long as you need us.",
                 },
                 {
-                  i: "💬",
+                  i: MessageCircle,
                   t: "Plain-language advice",
                   d: "No jargon. You'll always understand exactly what we're doing and why.",
                 },
                 {
-                  i: "🤝",
+                  i: Handshake,
                   t: "You deal with the owners",
                   d: "The people you meet are the people doing the work. Nothing gets passed on.",
                 },
@@ -502,7 +509,7 @@ function Index() {
                   key={c.t}
                   className="rounded-2xl border border-border bg-card p-6 shadow-sm"
                 >
-                  <div className="text-2xl">{c.i}</div>
+                  <c.i className="h-7 w-7 text-gold" aria-hidden />
                   <h3 className="mt-3 font-bold text-navy">{c.t}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{c.d}</p>
                 </article>
@@ -599,16 +606,16 @@ function Index() {
             </p>
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {[
-                ["📧", "Email", "hello@fitbss.com", "mailto:hello@fitbss.com"],
-                ["📍", "Location", "United Kingdom — remote & on-site", null],
-                ["🕐", "Hours", "Monday – Friday, 9:00am – 5:30pm", null],
-              ].map(([icon, label, value, href]) => (
+                [Mail, "Email", "hello@fitbss.com", "mailto:hello@fitbss.com"],
+                [MapPin, "Location", "United Kingdom — remote & on-site", null],
+                [Clock, "Hours", "Monday – Friday, 9:00am – 5:30pm", null],
+              ].map(([Icon, label, value, href]) => (
                 <div
                   key={label as string}
                   className="rounded-2xl border border-border bg-card p-6"
                 >
                   <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-lg bg-gold-pale text-xl">
-                    {icon}
+                    {(() => { const I = Icon as typeof Mail; return <I className="h-5 w-5 text-navy" aria-hidden />; })()}
                   </div>
                   <h3 className="mt-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                     {label}
@@ -682,6 +689,11 @@ function Index() {
                   </a>
                 </li>
               ))}
+              <li>
+                <Link to="/privacy" className="hover:text-gold">
+                  Privacy notice
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
