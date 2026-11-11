@@ -4,6 +4,8 @@ Last checked: 11 Nov 2026, 12:25 UTC. Live at https://fitbss.com (www redirects 
 
 ## Needs you (can't be done from here)
 
+- [ ] **Redeploy** so the new site-icon files go live: `git pull && npm install && npm run build && npx wrangler deploy`.
+- [ ] **Tell Google to refresh its saved icon.** Search Console → URL inspection → type `fitbss.com` → Request indexing. Repeat for `fitbss.com/privacy`. Google is still showing an old copy of the icon it saved before we changed it.
 - [ ] **Buy the hello@fitbss.com mailbox.** The address is on the site but the mailbox doesn't exist, so anything sent there bounces. Highest priority.
 - [ ] **One testimonial.** Agreed plan: bring in a single real client quote once there is one.
 - [ ] **Fees numbers.** Parked by choice — the page describes the process only. Add numbers only if you both agree them.
