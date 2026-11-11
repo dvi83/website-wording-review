@@ -43,6 +43,14 @@ export const Route = createFileRoute("/")({
             "Finance and IT support for UK small businesses, run by a husband-and-wife team.",
           areaServed: "United Kingdom",
           email: "hello@fitbss.com",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "26 Woodlands Road",
+            addressLocality: "Sittingbourne",
+            addressRegion: "Kent",
+            postalCode: "ME10 4SP",
+            addressCountry: "GB",
+          },
           founder: [
             { "@type": "Person", name: "Veronica Vladiuc", jobTitle: "Management Accountant" },
             { "@type": "Person", name: "Denis Vladiuc", jobTitle: "IT Specialist" },
@@ -698,7 +706,7 @@ function Index() {
           </div>
         </div>
         <div className="mx-auto mt-8 max-w-[1140px] border-t border-white/10 pt-6 text-xs">
-          © {new Date().getFullYear()} FIT Business Support LLP · Registered in England & Wales, company no. OC461767. All rights reserved.
+          © {new Date().getFullYear()} FIT Business Support LLP · Registered in England & Wales, company no. OC461767 · Registered office: 26 Woodlands Road, Sittingbourne, Kent, ME10 4SP. All rights reserved.
         </div>
       </footer>
     </div>
